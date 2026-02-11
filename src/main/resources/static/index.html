@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IFMIS-NG Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #e4e8ec);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .loader-container {
+            text-align: center;
+        }
+        .spinner {
+            width: 72px;
+            height: 72px;
+            border: 7px solid #e5e7eb;
+            border-top: 7px solid #2563eb;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 22px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+
+<body>
+<div class="loader-container">
+    <div class="spinner"></div>
+    <h2>Loading Dashboard</h2>
+    <p>Please wait while Jira data is being processed…</p>
+</div>
+
+<script>
+    setTimeout(() => {
+        window.location.href = '/jira-board-summary';
+    }, 300);
+</script>
+</body>
+</html>
